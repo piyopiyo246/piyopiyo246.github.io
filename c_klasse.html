@@ -2823,6 +2823,10 @@
 				grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
 			}
 		}
+
+		/* スキップリンク */
+		.skip-link{position:absolute;left:-9999px;top:0;background:#fff;padding:.5em 1em;z-index:100}
+		.skip-link:focus{left:0}
 	</style>
 </head>
 
@@ -2831,10 +2835,11 @@
 	<noscript>
 		<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MMJ4PJ3" height="0" width="0" style="display:none;visibility:hidden"></iframe>
 	</noscript>
+	<a href="#piyo" class="skip-link">本文へスキップ</a>
 
 	<header>
 		<h1 class="sr-only">メルセデス・ベンツ Cクラス 歴代スペック・グレード総合情報</h1>
-		<nav>
+		<nav aria-label="ページ内メニュー">
 			<div class="dashboard">
 				<ul class="b-box center">
 					<li class="i"><input class="top_btn1" type="button" onclick="location.href = '#model-in-jpn'" value="国内販売"></li>
@@ -2920,7 +2925,7 @@
 	</header>
 	<hr>
 
-	<nav id="galerie" class="contents">
+	<nav id="galerie" class="contents" aria-label="GALERIE">
 		<h2 class="bf0">Mercedes-Benz Pkw GALERIE</h2>
 		<div class="bk3 style-w2">
 			戦後の MB 画像を年代順に掲載しました
@@ -3408,7 +3413,7 @@
 	</article>
 	<hr>
 
-	<nav id="kakolog" class="contents">
+	<nav id="kakolog" class="contents" aria-label="過去ログ倉庫">
 		<h2 class="bf0">過去ログ倉庫</h2>
 		<div class="bk5 style-w2">
 			最大40スレ分1ページに集約。検索用にどぞ
@@ -26687,7 +26692,7 @@
 			</aside>
 		</div>
 		<div class="sitemap fs80p hiragino bgc-ricoh t2">
-			<nav class="t3 contents">
+			<nav class="t3 contents" aria-label="サイトマップ">
 				<div class="box16 m4">
 					<p class="f9 b">ホーム</p>
 					<ul class="t1">
