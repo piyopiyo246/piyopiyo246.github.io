@@ -58,6 +58,10 @@ p {
 	padding-right: 8px
 }
 
+.ch {
+	font-family: 'MS UI Gothic', "ＭＳ Ｐゴシック", "MS PGothic", sans-serif
+}
+
 img {
 	vertical-align: top;
 	margin: 0;
@@ -244,6 +248,17 @@ hr {
 	margin-top: -33.3px
 }
 
+.bf0:before {
+	content: "■ "
+}
+
+.bf1:before {
+	content: "▼";
+	margin: 0 10px 4px 0;
+	padding-left: 18px;
+	color: #afafaf
+}
+
 .af0::after {
 	content: " :"
 }
@@ -275,6 +290,10 @@ hr {
 
 .td5 {
 	color: #0d966b
+}
+
+.clr-gy {
+	color: #006c00
 }
 
 .t0 {
@@ -453,12 +472,24 @@ hr {
 	margin-left: 45px
 }
 
+.m3 {
+	margin-left: 54px
+}
+
 .m4 {
 	margin-left: 72px
 }
 
+.m05 {
+	margin-left: 90px
+}
+
 .m06 {
 	margin-left: 108px
+}
+
+.m07 {
+	margin-left: 126px
 }
 
 .m33 {
@@ -499,6 +530,7 @@ hr {
 .box52a,
 .box53,
 .box54,
+.box56,
 .box59a,
 .box68,
 .box68b,
@@ -562,6 +594,10 @@ hr {
 .box54 {
 	width: 540px
 }
+
+.box56 {
+	width: 560px
+		}
 
 .box59a {
 	width: 592px
