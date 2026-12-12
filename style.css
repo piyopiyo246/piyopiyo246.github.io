@@ -45,7 +45,8 @@ h1,
 h2,
 h3,
 h4,
-h5 {
+h5,
+h6 {
 	font-size: 17px;
 	font-weight: 800;
 	color: #666;
@@ -891,6 +892,11 @@ hr {
 	font-size: 17px;
 	margin: 0 12px 0 6px
 }
+.accordion-content-inner.subpage p {
+	margin: 0 12px 0 6px;
+	padding: 12px;
+	line-height:1.4
+}
 
 .accordion-multi-line {
 	display: flex;
@@ -987,7 +993,8 @@ iframe {
 
 .style-w h3,
 .style-w h4,
-.style-w h5 {
+.style-w h5,
+.style-w h6 {
 	color: #f2f2f2;
 	font-weight: 700;
 	margin-left: 18px;
