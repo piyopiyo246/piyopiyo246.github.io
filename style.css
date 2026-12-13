@@ -662,7 +662,6 @@ hr {
 
 .vmenu_all_action span {
 	cursor: pointer;
-	font-size: 17px
 }
 
 /* scrollbar 消す*/
@@ -925,7 +924,6 @@ hr {
 
 .accordion-header.subpage span,
 .accordion-header.subpage p {
-	font-size: 17px;
 	margin: 0 12px 0 6px
 }
 .accordion-content-inner.subpage p {
