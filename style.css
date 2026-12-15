@@ -521,6 +521,7 @@ hr {
 .box18,
 .box21,
 .box27,
+.box32,
 .box34,
 .box36,
 .box40,
@@ -557,6 +558,10 @@ hr {
 
 .box27 {
 	width: 270px
+}
+
+.box32 {
+	width: 320px
 }
 
 .box34 {
@@ -911,7 +916,7 @@ hr {
 	display: flex;
 	align-items: center;
 	flex-wrap: wrap;
-	padding: 0 0 0 30px;
+	padding: 0 0 0 34px;
 	gap: 8px;
 	flex: 1
 }
@@ -932,12 +937,17 @@ hr {
 	line-height:1.4
 }
 
-.accordion-multi-line {
+.accordion-multi-line,
+.accordion-multi-line2 {
 	display: flex;
 	flex-wrap: wrap;
 	padding: 0 0 0 42px;
 	gap: 8px;
 	width: 95%
+}
+
+.accordion-multi-line2 {
+	padding: 2px 0 6px 62px;
 }
 
 /* icon */
