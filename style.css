@@ -921,6 +921,14 @@ hr {
 	flex: 1
 }
 
+.accordion-header.subpage .accordion-sub  {
+  flex-basis: 100%;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+	margin: 0 0 0 -2px;
+}
+
 .accordion-right {
 	margin-left: auto;
 	padding: 0 18px 0;
